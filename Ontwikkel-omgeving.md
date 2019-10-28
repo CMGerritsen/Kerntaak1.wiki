@@ -14,6 +14,6 @@ Software:
 |Besturings systeem|Windows 10|
 |IDE|Jetbrains Phpstorm|
 |Locale Webserver|Xampp|
-|Database|Xammp|
+|Database|Mysql|
 |Browser|Google chrome|
 |Plugin/framework|Symfony 4 met composer|
