@@ -1,6 +1,8 @@
 ## 1 Inleiding
 ### 1.1 Opdrachtnemer
-Mijn naam is Chris Gerritsen Applicatie en mediaontwikkelaar voor het bedrijf Webbouw. Voornamelijk werk ik aan webapplicaties en webapps. Samen met Webbouw heb ik voor verschillende klanten al webapplicatie en webapps gemaakt. Aangezien ik naast mijn andere opdrachten tijd over heb wordt deze opdracht mij aangewezen. 
+Mijn naam is Chris Gerritsen Applicatie en mediaontwikkelaar voor het bedrijf NewApps. Voornamelijk werk ik aan webapplicaties en webapps. Samen met NewApps heb ik voor verschillende klanten al webapplicatie en webapps gemaakt. Aangezien ik naast mijn andere opdrachten tijd over heb wordt deze opdracht mij aangewezen.
+
+Mijn Taak voor dit project is dat ik verantwoordelijk ben voor het het documenteren van de applicatie.
 
 In dit bestand vind je de informatie over de applicatie en het bedrijf en wat de doelgroepen zijn van de applicatie.
 
