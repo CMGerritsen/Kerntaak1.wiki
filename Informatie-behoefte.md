@@ -33,4 +33,5 @@ Proces van de functies
 ## 7 Overig
 Moscow
 
+Extra informatie:
 https://github.com/MiguelFieira/AMO-HANDBOEK/wiki/Kerntaak-1
