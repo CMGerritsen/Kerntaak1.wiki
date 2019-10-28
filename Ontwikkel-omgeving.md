@@ -17,3 +17,4 @@ Software:
 |Database|Mysql|
 |Browser|Google chrome|
 |Plugin/framework|Symfony 4 met composer|
+|Online tools|Figma.com, Draw.io|
