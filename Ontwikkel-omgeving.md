@@ -4,7 +4,7 @@ Hardware:
 |------|------|
 |Computer|Intel Core i7 <br> 16 GB werkgeheugen <br> 1256 GB opslag HDD en SSD <br> NVIDIA GeForce GTX 1050 |
 |Beeldscherm|24 inch Full HD|
-|Toetsenbord|...|
+|Toetsenbord|Met USB aansluiting|
 |Muis|Met USB aansluiting|
 
 Software:
