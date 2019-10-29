@@ -1,5 +1,5 @@
 ## 1 Technische specificaties
-Activity diagram
+Usecase diagram (Activity diagram)
 
 ## 2 Relationeel datamodel 
 ERD
