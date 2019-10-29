@@ -7,7 +7,9 @@ Mijn Taak voor dit project is dat ik verantwoordelijk ben voor het het documente
 In dit bestand vind je de informatie over de applicatie en het bedrijf en wat de doelgroepen zijn van de applicatie.
 
 ### 1.2 Doelstelling/taken
-Wat zijn de doelen en taken van dit project
+Het bedrijf heeft gemerkt dat de bedeiening veel fouten maakt met het reserveren van de tafels. Het aannemen van tafels gebeurt nu via papier. De reserveringen worden later verwerkt in een automatisch systeem.
+
+Het doel is dat de medewerkers van Exellent Taste reserveringen kunnen plaatsen via een automatiseerd systeem. Het is ook de bedoeling dat de medewerkers van Exellent Taste bestellingen kunnen plaatsen via een automatiseerd systeem.
 
 ## 2 Bedrijf
 ### 2.1 Bedrijfsbeschrijving
