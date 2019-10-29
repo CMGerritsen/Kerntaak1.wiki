@@ -3,7 +3,7 @@ In dit ontwerp word er een overzicht gemaakt van de functionaliteiten waaraan de
 
 ## 2 Functionaliteiten
 Moscow
-Usecase
+(Usecase)
 
 ## 3 Basis lay-out
 wireframes
